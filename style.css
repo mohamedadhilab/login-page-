@@ -1,0 +1,115 @@
+:root {
+    --primary-color: #4f46e5;
+    --text-main: #1f2937;
+    --bg-gray: #04090e;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg-gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 { margin-bottom: 0.5rem; color: var(--text-main); }
+p { color: #6b7280; margin-bottom: 1.5rem; font-size: 0.9rem; }
+
+.input-group { margin-bottom: 1.2rem; }
+label { display: block; font-size: 0.85rem; font-weight: 500; margin-bottom: 0.5rem; }
+
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    box-sizing: border-box; /* Crucial for padding */
+}
+
+.password-wrapper { position: relative; }
+#togglePassword {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-btn:hover { background: #4338ca; }
+/* This container acts as the anchor for the eye button */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+
+#password {
+    width: 100%;
+    padding: 12px 45px 12px 12px; 
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#password:focus {
+    border-color: #4f46e5; 
+}
+
+
+#togglePassword {
+    position: absolute;
+    right: 12px;          
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0;
+    color: #6b7280;      
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;    
+}
+
+
+#togglePassword:hover {
+    color: #111827;        
+}
